@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Romie Beauty Salon | Services</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"defer></script>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Romie <span>Beauty Salon</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <h1>Our Beauty Services</h1>
+            <p>Discover the beauty services we offer.</p>
+        </section>
+
+        <section class="services-section section-padding">
+            <div class="section-heading">
+                <p>WHAT WE OFFER</p>
+                <h2>Our Services and Prices</h2>
+            </div>
+
+            <div class="services-grid">
+
+                <div class="service-card">
+                    <img src="images/Gallery 33.jpg" alt="Hair styling service">
+                    <h3>Hair Styling</h3>
+                    <p>Beautiful hairstyles to match your personality and style.</p>
+                    <p class="price">From UGX 20,000</p>
+                </div>
+
+                <div class="service-card">
+                    <img src="images/Gallery 20.jpg" alt="Nail care and manicure">
+                    <h3>Manicure and Pedicure</h3>
+                    <p>Professional nail care to keep your hands and feet beautiful.</p>
+                    <p class="price">From UGX 15,000</p>
+                </div>
+
+                <div class="service-card">
+                    <img src="images/Gallery 30.jpg" alt="Professional makeup service">
+                    <h3>Makeup</h3>
+                    <p>Makeup for parties, weddings and special occasions.</p>
+                    <p class="price">From UGX 30,000</p>
+                </div>
+
+                <div class="service-card">
+                    <img src="images/Gallery 32.jpg" alt="Facial beauty treatment">
+                    <h3>Facial Treatment</h3>
+                    <p>Beauty treatments designed to refresh and care for your skin.</p>
+                    <p class="price">From UGX 25,000</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="price-estimator section-padding">
+            <div class="section-heading">
+                <p>PLAN YOUR VISIT</p>
+                <h2>Estimate Your Service Cost</h2>
+            </div>
+
+            <label for="serviceSelect">Choose a service:</label>
+
+            <select id="serviceSelect">
+                <option value="">Select a service</option>
+                <option value="20000">Hair Styling - UGX 20,000</option>
+                <option value="15000">Manicure and Pedicure - UGX 15,000</option>
+                <option value="30000">Makeup - UGX 30,000</option>
+                <option value="25000">Facial Treatment - UGX 25,000</option>
+            </select>
+
+            <button type="button" class="btn" id="calculatePrice">
+                Calculate Price
+            </button>
+
+            <p id="priceResult" aria-live="polite">Your estimated cost will appear here.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Romie Beauty Salon. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Romie Beauty Salon | Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Romie <span>Beauty Salon</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <h1>Our Beauty Gallery</h1>
+            <p>A look at our beauty work and services.</p>
+        </section>
+
+        <section class="gallery-section section-padding">
+            <div class="section-heading">
+                <p>OUR WORK</p>
+                <h2>Beauty in Every Detail</h2>
+            </div>
+
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="hair">Hair</button>
+                <button class="filter-btn" data-filter="nails">Nails</button>
+                <button class="filter-btn" data-filter="makeup">Makeup</button>
+            </div>
+
+            <div class="gallery-grid">
+
+                <div class="gallery-item" data-category="hair">
+                    <img src="images/Gallery 1.jpg" alt="Hair styling work at Joana Beauty Salon">
+                </div>
+
+                <div class="gallery-item" data-category="nails">
+                    <img src="images/Gallery 12.jpg" alt="Nail art service at Joana Beauty Salon">
+                </div>
+
+                <div class="gallery-item" data-category="hair">
+                    <img src="images/Gallery 9.jpg" alt="Beautiful hairstyle created at the salon">
+                </div>
+
+                <div class="gallery-item" data-category="nails">
+                    <img src="images/Gallery 4.jpg" alt="Manicure service at Joana Beauty Salon">
+                </div>
+
+                <div class="gallery-item" data-category="makeup">
+                    <img src="images/Gallery 8.jpg" alt="Professional makeup look">
+                </div>
+                <div class="gallery-item" data-category="makeup">
+                    <img src="images/Gallery 14.jpg" alt=" glam makeup look">
+                </div>
+            </div>
+
+            </div>
+        </section>
+    </main>
+
+
+
+
+    <footer>
+        <p>&copy; 2026 Romie Beauty Salon. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

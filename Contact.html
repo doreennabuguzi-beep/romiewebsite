@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Romie Beauty Salon | Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Romie <span>Beauty Salon</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="owner.html">Owner Dashboard</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <h1>Contact Romie Beauty Salon</h1>
+            <p>We would love to hear from you.</p>
+        </section>
+
+        <section class="contact-section section-padding">
+
+            <div class="contact-info">
+                <h2>Get In Touch</h2>
+
+                <p>
+                    Do you want to book an appointment or ask about our services?
+                    Contact us using the details below.
+                </p>
+
+                <div class="contact-detail">
+                    <h3>Location</h3>
+                    <p>Enter your salon location here.</p>
+                </div>
+
+                <div class="contact-detail">
+                    <h3>Phone Number</h3>
+                    <p>0763353812</p>
+                </div>
+                <div class="contact-detail">
+                    <h3>Email Address</h3>
+                    <p><a href="mailto:romiebeautysalon@gmail.com">romiebeautysalon@gmail.com</a></p>
+                </div>
+                <div class="contact-detail">
+                    <h3>Whatsapp</h3>
+                    <a href="https://wa.me/0763353812?text=Hello%20I%20want%20to%20book%20an%20appoinment"target="_blank"> Book throug Whatsapp</a>
+
+                </div>
+
+
+                <div class="contact-detail">
+                    <h3>Opening Hours</h3>
+                    <p>Monday - Saturday: 8:00 AM - 7:00 PM</p>
+                </div>
+            </div>
+
+            <div class="booking-form-container">
+                <h2>Book an Appointment</h2>
+
+                <form id="bookingForm">
+
+                    <label for="customerName">Your Name</label>
+                    <input type="text" id="customerName" name="customerName"
+                           placeholder="Enter your full name" required>
+
+                    <label for="customerPhone">Phone Number</label>
+                    <input type="tel" id="customerPhone" name="customerPhone"
+                           placeholder="Enter your phone number" required>
+
+                    <label for="bookingService">Choose a Service</label>
+                    <select id="bookingService" name="bookingService" required>
+                        <option value="">Select a service</option>
+                        <option value="Hair Styling">Hair Styling</option>
+                        <option value="Manicure and Pedicure">Manicure and Pedicure</option>
+                        <option value="Makeup">Makeup</option>
+                        <option value="Facial Treatment">Facial Treatment</option>
+                    </select>
+
+                    <label for="bookingDate">Preferred Date</label>
+                    <input type="date" id="bookingDate" name="bookingDate" required>
+
+                    <label for="customerMessage">Additional Message</label>
+                    <textarea id="customerMessage" name="customerMessage"
+                              rows="5" placeholder="Write your message here..."></textarea>
+
+                    <button type="submit" class="btn">Send Booking Request</button>
+
+                    <p id="formMessage" aria-live="polite"></p>
+
+                </form>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Romie Beauty Salon. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Owner Dashboard | Romie Beauty Salon</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                Romie <span>Beauty Salon</span>
+            </a>
+
+            <a href="index.html" class="btn">Back to Website</a>
+        </nav>
+    </header>
+
+    <main class="owner-page">
+
+        <!-- OWNER LOGIN -->
+        <section class="owner-login" id="ownerLogin">
+
+            <h1>Owner Login</h1>
+            <p>Enter your password to access salon appointments.</p>
+
+            <form id="ownerLoginForm">
+
+                <label for="ownerPassword">Password</label>
+
+                <input
+                    type="password"
+                    id="ownerPassword"
+                    placeholder="Enter owner password"
+                    required
+                >
+
+                <button type="submit" class="btn">
+                    Login
+                </button>
+
+                <p id="loginMessage" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+
+        <!-- OWNER DASHBOARD -->
+        <section class="owner-dashboard" id="ownerDashboard" hidden>
+
+            <div class="dashboard-heading">
+                <div>
+                    <p>ROMIE BEAUTY SALON</p>
+                    <h1>Appointment Dashboard</h1>
+                </div>
+
+                <button id="logoutButton" class="btn">
+                    Logout
+                </button>
+            </div>
+
+
+            <!-- APPOINTMENT STATISTICS -->
+            <div class="dashboard-stats">
+
+                <div class="stat-card">
+                    <h2 id="totalBookings">0</h2>
+                    <p>Total Bookings</p>
+                </div>
+
+                <div class="stat-card">
+                    <h2 id="pendingBookings">0</h2>
+                    <p>Pending</p>
+                </div>
+
+                <div class="stat-card">
+                    <h2 id="confirmedBookings">0</h2>
+                    <p>Confirmed</p>
+                </div>
+
+            </div>
+
+
+            <!-- APPOINTMENTS TABLE -->
+            <div class="appointments-container">
+
+                <h2>Customer Appointments</h2>
+
+                <p id="emptyMessage">
+                    No appointments have been received yet.
+                </p>
+
+                <div class="table-wrapper">
+
+                    <table id="appointmentsTable">
+
+                        <thead>
+                            <tr>
+                                <th>Customer</th>
+                                <th>Phone</th>
+                                <th>Service</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="appointmentsList">
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy;Romie Beauty Salon. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
